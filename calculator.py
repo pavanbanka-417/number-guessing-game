@@ -22,4 +22,5 @@ def calculator(num1 , operator, num2):
 
 
 result = calculator(num1 , operator, num2)
+
 print(result)
